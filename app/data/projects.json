@@ -17,14 +17,10 @@
             {
                 "text": "Github",
                 "url": "https://github.com/Green-Squad/AT-Forecast-Android"
-            },
-            {
-                "text": "Play Store",
-                "url": "https://play.google.com/store/apps/details?id=com.greensquad.atforecast"
             }
         ],
         "imageSrc": "img/atfandroid.png",
-        "imageLink": "https://play.google.com/store/apps/details?id=com.greensquad.atforecast"
+        "imageLink": "https://github.com/Green-Squad/AT-Forecast-Android"
     },
     {
         "name": "ATForecast",
